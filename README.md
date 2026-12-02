@@ -3,7 +3,7 @@
 An interactive Business Intelligence web application built with **Streamlit** and **Plotly** to evaluate omni-channel revenue growth, net profit margins, promotional discount erosion, and return on ad spend (ROAS) across global markets.
 
 ## 🔗 Live Application
-- **Live Public URL:** `[PASTE_YOUR_STREAMLIT_CLOUD_URL_HERE]`
+- **Live Public URL:** `https://nourhan-moustafa-kamel-7kbbvkplz7ejxqxps8fstc.streamlit.app/`
 
 ---
 
